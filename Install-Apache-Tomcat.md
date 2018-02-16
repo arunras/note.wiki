@@ -15,3 +15,14 @@ $ catalina run
 ```
 $ catalina stop
 ```
+> ## Configure Tomcat
+```
+$ vim /usr/local/Cellar/tomcat/9.0.4/libexec/conf/tomcat-users.xml
+```
+* **Enable the GUI manager**
+```
+<tomcat-users...>
+  ...
+  <user username="username" password="password" roles="manager-gui"/>
+</tomcat-users>
+```
