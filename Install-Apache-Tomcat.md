@@ -28,3 +28,8 @@ $ vim /usr/local/Cellar/tomcat/9.0.4/libexec/conf/tomcat-users.xml
 ```
 > ## GUI Manager
 [http://localhost:8080/manager/html](http://localhost:8080/manager/html)
+
+> ## Services running on the port
+```
+$ lsof -i :8080
+```
