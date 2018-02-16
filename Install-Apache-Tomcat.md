@@ -26,3 +26,5 @@ $ vim /usr/local/Cellar/tomcat/9.0.4/libexec/conf/tomcat-users.xml
   <user username="username" password="password" roles="manager-gui"/>
 </tomcat-users>
 ```
+> ## GUI Manager
+[http://localhost:8080/manager/html](http://localhost:8080/manager/html)
