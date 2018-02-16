@@ -11,3 +11,19 @@ $ rm -rf ~/Library/Developer/
 ```
 $ rm -rf ~/Library/Caches/com.apple.dt.Xcode/*
 ```
+> ## Install Standalone Command Lines Developer Tools
+```
+$ xcode-select --install
+```
+> ## Update Xcode's path
+```
+$ sudo xcode-select --switch /Library/Developer/CommandLineTools
+```
+> ## Install Homebrew
+```
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+> ## Test Homebrew
+```
+$ brew doctor
+```
