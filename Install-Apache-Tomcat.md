@@ -27,5 +27,4 @@ $ vim /usr/local/Cellar/tomcat/9.0.4/libexec/conf/tomcat-users.xml
 </tomcat-users>
 ```
 > ## GUI Manager
-[http://localhost:8080/manager/html](http://localhost:8080/manager/html){:target="_blank"}
-<a href="http://localhost:8080/manager/html" target="_blank">http://localhost:8080/manager/html</a>
+[http://localhost:8080/manager/html](http://localhost:8080/manager/html)
